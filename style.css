@@ -1,0 +1,187 @@
+
+html{
+    scroll-behavior: smooth;
+
+
+}
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+}
+
+header{
+    background-color: hsl(94, 88%, 16%);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 15px 100px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+   
+}
+@media (max-width: 768px){
+    header{
+        flex-direction: column;
+        height: auto;
+    }}
+
+.top-btn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    text-decoration: none;
+    background-color: hsl(94, 88%, 16%);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.top-btn:hover{
+    background-color: hsl(94, 89%, 28%);
+}
+
+
+
+.navbar li{
+     color:hsl(40, 100%, 94%);
+}
+
+.navbar ul{
+     margin-right: 25px;
+    list-style-type: none  ;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.navbar a{
+    color:hsl(40, 100%, 94%);
+    text-decoration: none;
+    padding: 15px;   
+
+}
+.navbar a:hover{
+    background-color: hsl(94, 89%, 28%);
+    color: hsl(40, 100%, 94%);
+    border-radius: 5px;
+
+}
+
+footer{
+    background-color: hsl(94, 88%, 16%);
+    color: hsl(40, 100%, 94%);
+    text-align: center;
+    padding: 20px;
+    margin-top: 165px;
+}
+
+body{
+     background-color:hsl(40, 100%, 94%);;
+}
+
+main{
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+
+h2{
+    margin-left: 20px;
+    margin-bottom: 20px;   
+}
+
+h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+a{
+font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+p{font-family: 'Times New Roman', Times, serif;
+ margin-top: 10px;
+ margin-bottom: 10px;
+ margin-left: 20px;
+
+}
+
+
+.gallery{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+
+}
+
+.gallery img{
+    width: 750px;
+    height: 325px;
+    border-radius: 10px;
+    border: solid hsl(94, 88%, 16%);
+    margin-top: 10px;
+}
+
+
+
+
+#pic1{
+    margin-left: 45px; margin-bottom: 50px;
+}
+
+#pic2{
+    margin-left: 45px; margin-bottom: 50px;
+}
+
+#pic3{
+    margin-left: 45px; margin-bottom: 50px;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+aside{
+    width: 35%;
+    padding: 20px;
+}
+
+section{
+    flex: 0.7;
+    padding: 20px;
+}
+
+article{
+    flex: 0.5;
+    padding: 20px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
